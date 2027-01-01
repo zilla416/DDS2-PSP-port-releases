@@ -2,9 +2,9 @@
 
 Builds of the PSP port of Digital Devil Saga 2 (dds2). The latest build is on the [Releases](../../releases) page.
 
-This repo holds the program and the scripts that make its data. The game is not in it: no disc image, no saves, no music and no movies. You make those yourself from your own disc, and they stay on your memory card. Even the program is not whole without your disc: the tables of the game's own executable are left out, and the script puts them back from your image. One thing in the download is Atlus's art: the icon and the background in the PSP's menu.
+This repo holds the program and the scripts that make its data. The game is not in it: no disc image, no saves, and none of the music and movies that the game plays. You make those yourself from your own disc, and they stay on your memory card. Even the program is not whole without your disc: the tables of the game's own executable are left out, and the script puts them back from your image. One thing in the download is Atlus's: what you see and hear in the PSP's menu. That is the icon, a film of 15 seconds, the background, and 15 seconds of music.
 
-⚠️ This is a very early test build, earlier than the ones of the first game. It starts, you can walk, fight and watch scenes, and it has sound and films. But scenes and battles with many light effects are slow, and nobody has played far yet. Expect glitches, and save often.
+⚠️ This is an early test build. You can walk, fight, watch scenes and save, and it has sound and films. Some moments with many light effects are still slow, and nobody has played it through yet. Expect glitches, and save often.
 
 Megaten Vita Ports Discord server: https://discord.gg/TGetAmNaHE
 
@@ -72,7 +72,7 @@ It writes the new program onto the card, which takes seconds. Your saves stay. I
 - HOME ends the game.
 - The PSP hangs in a film? Start the game and hold **R** until the logos come: then there are no films.
 - Trouble with the voices? Open `play.cfg` on the card and change `speech 1` to `speech 0`.
-- Do not let the PSP go to sleep while the game runs: that is not tried yet in this game.
+- Do not let the PSP go to sleep while a film runs.
 
 ## Support development for the SMT Vita ports: https://ko-fi.com/zilla416  ❤️
 

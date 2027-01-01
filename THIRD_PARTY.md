@@ -10,4 +10,4 @@ The program is linked with these libraries. Their full texts are in the folder `
 | Persona 4 for PSP: the crash catcher, and how a film is handed to the PSP's video part | MIT, `licences/persona4-psp.txt` | the Persona 4 for PSP contributors |
 | Archivo and Unbounded, the letters of the start screen | SIL Open Font License 1.1, `licences/eye-fonts.txt` | https://github.com/Omnibus-Type/Archivo, https://github.com/googlefonts/unbounded |
 
-Digital Devil Saga 2 is a game by Atlus. The icon and the background in the PSP's menu are made from Atlus's art. This project has nothing to do with Atlus or Sony, and you need your own copy of the game.
+Digital Devil Saga 2 is a game by Atlus. The pictures, the short film and the music in the PSP's menu are Atlus's. This project has nothing to do with Atlus or Sony, and you need your own copy of the game.

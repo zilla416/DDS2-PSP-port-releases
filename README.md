@@ -13,7 +13,7 @@ The first game has its own page: https://github.com/zilla416/DDS-PSP-port-releas
 ## What you need
 
 - **A PSP with 64 MB of memory:** PSP-2000, PSP-3000, PSP Go or PSP Street. The PSP-1000 has 32 MB, the game does not fit. So far this game was tried on a **PSP Go** only. If you have another model, your report is worth a lot.
-- **Custom firmware.** Tried with ARK-5 only.
+- **Custom firmware.** Tried with ARK-5 only. Its setting **Use Extra Memory** must not be Off. Default is right.
 - **4.5 GB free on the memory card.**
 - Your own disc image of **Digital Devil Saga 2 (USA)**, a plain `.iso` (SLUS-21152). Other regions and the first game are refused.
 - On a PC: Python 3.9 or newer (python.org), numpy (`pip install numpy`) and ffmpeg, a full build. On Windows: `winget install Gyan.FFmpeg`, then open a new command window. About 10 GB of free space while it works.
@@ -70,6 +70,7 @@ It writes the new program onto the card, which takes seconds. Your saves stay. I
 ## Good to know
 
 - HOME ends the game.
+- It says "The start failed"? Most likely your files are fine, but the PSP kept half of its memory. In ARK-5 open the custom firmware settings in the PSP's menu, set **Use Extra Memory** to **Default** and restart the PSP. In the file `PSP/SAVEDATA/ARK_01234/SETTINGS.TXT` that is the line `always, highmem, on`. Another firmware: look for a setting like "extra RAM" or "high memory".
 - The PSP hangs in a film? Start the game and hold **R** until the logos come: then there are no films.
 - Trouble with the voices? Open `play.cfg` on the card and change `speech 1` to `speech 0`.
 - Do not let the PSP go to sleep while a film runs.
